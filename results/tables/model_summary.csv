@@ -1,0 +1,5 @@
+﻿model,objective_value,unit,status,objective_type
+Linear Programming,2200,TL,Optimal,Profit Maximization
+Network Design,2050,TL,Optimal baseline result,Cost Minimization
+Green Logistics,2370,TL,Optimal baseline result,Cost Minimization
+Single-Machine Scheduling,29,Weighted Time Units,Baseline result; solver status to be revalidated,Weighted Completion Time Minimization

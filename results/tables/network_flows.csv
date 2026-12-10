@@ -1,0 +1,12 @@
+﻿scenario,stage,origin,destination,quantity
+Standard Network,Inbound,F1,W2,60
+Standard Network,Inbound,F2,W2,150
+Standard Network,Outbound,W2,C1,80
+Standard Network,Outbound,W2,C2,70
+Standard Network,Outbound,W2,C3,60
+Green Logistics,Inbound,F1,W1,72
+Green Logistics,Inbound,F2,W2,138
+Green Logistics,Outbound,W1,C1,72
+Green Logistics,Outbound,W2,C1,8
+Green Logistics,Outbound,W2,C2,70
+Green Logistics,Outbound,W2,C3,60
