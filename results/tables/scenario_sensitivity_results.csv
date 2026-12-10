@@ -1,0 +1,16 @@
+﻿demand_multiplier,total_demand,carbon_limit_kg,solver_status,total_cost_TL,actual_emissions_kg,remaining_carbon_allowance_kg,open_warehouses
+0.9,189.0,1000,Optimal,2287.0,1000.0,0.0,"W1, W2"
+0.9,189.0,1200,Optimal,2243.0,1044.0,156.0,"W1, W2"
+0.9,189.0,1400,Optimal,2243.0,1044.0,356.0,"W1, W2"
+0.9,189.0,1600,GapLimit,1860.0,1560.0,40.0,W2
+0.9,189.0,1800,GapLimit,1860.0,1560.0,240.0,W2
+1.0,210.0,1000,Infeasible,,,,
+1.0,210.0,1200,Optimal,2370.0,1200.0,0.0,"W1, W2"
+1.0,210.0,1400,Optimal,2370.0,1160.0,240.0,"W1, W2"
+1.0,210.0,1600,Optimal,2370.0,1160.0,440.0,"W1, W2"
+1.0,210.0,1800,GapLimit,2050.0,1800.0,-0.0,W2
+1.1,231.0,1000,Infeasible,,,,
+1.1,231.0,1200,Infeasible,,,,
+1.1,231.0,1400,Optimal,2497.0,1276.0,124.0,"W1, W2"
+1.1,231.0,1600,Optimal,2497.0,1276.0,324.0,"W1, W2"
+1.1,231.0,1800,Optimal,2497.0,1276.0,524.0,"W1, W2"
