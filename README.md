@@ -14,6 +14,8 @@ The project currently contains four optimization models:
 | 02 – Network Design | Supply Chain Network Design (MILP) | Minimize total distribution cost |
 | 03 – Green Logistics | Sustainable Network Design (MILP) | Minimize cost under an emissions limit |
 | 04 – Scheduling | Single-Machine Scheduling | Minimize weighted completion time |
+| 05 – Results Reporting | CSV-Based Results Export | Export optimization results into structured datasets |
+| 06 – Data Visualization | Optimization Results Visualization | Visualize production, network flows, costs, and emissions |
 | 07 – Scenario Analysis | Demand and Carbon Limit Scenarios | Evaluate cost, emissions, and feasibility |
 
 ## 1. Linear Programming – Product Mix Optimization
@@ -107,6 +109,12 @@ Supply_Chain_Optimization/
 ├── 04_Scheduling/
 │   ├── job_shop_scheduling.py
 │   └── Scheduling_Notes.md
+
+├── 05_Results_Reporting/
+│   └── export_results.py
+
+├── 06_Data_Visualization/
+│   └── visualize_results.py
 
 │├── 07_Scenario_Analysis/
 │   ├── scenario_analysis.py
